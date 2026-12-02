@@ -1,0 +1,39 @@
+# Mystery Escape Game
+
+## About the Project
+A simple interactive text-based game written in Python that runs in the terminal.
+The player wakes up in a locked room and must explore the environment,
+find the hidden key, and escape the room.
+
+## How to Run the Game
+Make sure Python 3 is installed on your system, then run the following command
+inside the project folder:
+python main.py
+
+## Project structure
+```text
+mystery_escape_game/
+├── main.py
+├── README.md
+└── .gitignore
+```
+---
+
+### Important notes:
+
+1. **File name**: If you saved the Starter code with a different name (e.g., `game.py`), update the run command in the README to match your actual file name.
+
+2. **Code blocks inside README**: Pay attention to the backticks — code blocks use three backticks (```` ``` ````) on their own lines. The structure above follows this correctly.
+
+3. **After creating the file**, run:
+
+```bash
+git add README.md
+git status
+```
+
+
+
+
+
+
