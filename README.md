@@ -6,9 +6,11 @@ The player wakes up in a locked room and must explore the environment,
 find the hidden key, and escape the room.
 
 ## How to Run the Game
-Make sure Python 3 is installed on your system, then run the following command
-inside the project folder:
+1. Make sure Python 3 is installed on your system
+2. run the following command inside the project folder:
+```
 python main.py
+```
 
 ## Project structure
 ```text
